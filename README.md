@@ -2,4 +2,5 @@
 
 Статичная страница на GitHub Pages. Стиль по брендбуку (Integral-Brandbook.zip).
 Заявки: кнопка ведёт в Telegram-бот (`?start=site`), бот заводит карточку на доске.
-Правки: изменить `index.html` / `integral.css`, затем commit и push в `main`.
+Адрес: https://aintegral.tech. Главная (`index.html`) собрана из Integral-Design-Kit.zip (22.12.2026), к ней добавлен подвал; услуги в `services.html`.
+Правки: изменить HTML / `integral.css`, затем commit и push в `main`.
