@@ -5,13 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Согласие на обработку персональных данных — Интеграл</title>
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
-<link rel="stylesheet" href="integral.css">
+<link rel="stylesheet" href="kit.css">
 </head>
 <body>
-<header class="wrap"><a href="./" class="brand"><img src="img/wordmark.svg" alt="Integral" width="494" height="156"><span>Интеграл</span></a><nav><a href="./">На главную</a></nav></header>
-<main class="wrap doc">
+<a class="skip" href="#main">К содержанию</a>
+<header><a class="brand" href="./"><img class="mark" src="img/mark-dark.svg" alt="На главную"><span>Интеграл</span></a>
+<div class="tools"><button id="theme" onclick="theme()" title="Сменить тему" aria-label="Тёмная тема" aria-pressed="false"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg></span></button></div></header>
+<main class="page" id="main">
 <h1>Согласие на обработку персональных данных</h1>
-<p class="note">Редакция от 14 декабря 2026 года</p>
+<p class="lead note">Редакция от 14 декабря 2026 года</p>
+<article class="panel doc block">
+
+
 
 <p>Нажимая кнопку «Даю согласие» в боте <a href="https://t.me/orderikbot">@orderikbot</a>, я свободно, своей волей и в своём интересе даю согласие Мальсагову Магомеду Хусейновичу (г. Москва) на обработку моих персональных данных на следующих условиях.</p>
 <h2>Какие данные</h2>
@@ -23,7 +28,11 @@
 <h2>Срок и отзыв</h2>
 <p>Согласие действует до достижения цели, но не дольше одного года после последнего обращения. Я могу отозвать его в любой момент командой <b>/delete</b> в боте; после этого данные удаляются, если закон не требует их хранить.</p>
 <p>Порядок обработки описан в <a href="privacy.html">политике обработки персональных данных</a>.</p>
+</article>
 </main>
-<footer class="wrap"><span>Мальсагов Магомед Хусейнович, г. Москва</span><a href="privacy.html">Политика обработки персональных данных</a><a href="consent.html">Согласие на обработку</a></footer>
+<footer><a href="https://t.me/orderikbot?start=site" target="_blank" rel="noopener">Обсудить задачу в Telegram</a> · <a href="./">Портфолио</a> · <a href="services.html">Услуги и цены</a>
+<p>Команда «Интеграл» (Integral). Владелец сайта: Мальсагов Магомед Хусейнович, г. Москва</p>
+<p><a href="privacy.html">Политика обработки персональных данных</a> · <a href="consent.html">Согласие на обработку</a></p></footer>
+<script>function theme(){var d=document.documentElement.classList.toggle('dark');document.getElementById('theme').setAttribute('aria-pressed',d)}</script>
 </body>
 </html>
